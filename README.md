@@ -1,2 +1,5 @@
 # git-fundamentals
-This repository is created as part of my learning git and its fundamentals. 
+
+This is my public repository to track my Git learning journey!
+- 7 Years of Software Engineering Experience
+- I feel no shame in learning something very basic this late. Better late than never.
